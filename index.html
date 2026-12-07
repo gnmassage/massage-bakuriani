@@ -168,7 +168,7 @@
 
         .medical-note { margin-top: 1.35rem; font-size: 0.83rem; color: #8c948f; text-align: center; }
 
-        /* Neuromarketing Step-by-Step Process */
+        /* Step-by-Step Process */
         .steps-section { margin-top: 4rem; }
         .steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
         .step-card { background: rgba(255, 255, 255, 0.025); border: 1px solid rgba(212, 175, 55, 0.18); border-radius: 18px; padding: 1.4rem; }
@@ -176,44 +176,53 @@
         .step-title { color: #fff; font-weight: 600; font-size: 1.02rem; margin-bottom: 0.45rem; }
         .step-desc { color: #a5aba7; font-size: 0.89rem; font-weight: 300; line-height: 1.55; }
 
-        /* Therapist Section with Photo */
+        /* Therapist Profile & Photo Section */
         .therapist-section {
             margin-top: 4rem;
-            background: linear-gradient(145deg, rgba(255,255,255,0.03), rgba(30,64,39,0.16));
-            border: 1px solid rgba(212, 175, 55, 0.3);
-            border-radius: 24px;
-            padding: 2.2rem 1.8rem;
+            background: linear-gradient(145deg, rgba(255,255,255,0.035), rgba(30,64,39,0.2));
+            border: 1.5px solid rgba(212, 175, 55, 0.38);
+            border-radius: 26px;
+            padding: 2.4rem 2rem;
             display: flex;
             align-items: center;
-            gap: 2.2rem;
+            gap: 2.4rem;
+            box-shadow: 0 18px 40px rgba(0, 0, 0, 0.4);
         }
         .therapist-img-container {
             flex-shrink: 0;
-            width: 220px;
-            height: 280px;
-            border-radius: 20px;
+            width: 240px;
+            height: 300px;
+            border-radius: 22px;
             overflow: hidden;
-            border: 2px solid rgba(212, 175, 55, 0.55);
-            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
-            background: #141c16;
+            border: 2.5px solid #D4AF37;
+            box-shadow: 0 14px 36px rgba(212, 175, 55, 0.16);
+            background: linear-gradient(160deg, #16241b, #0e1410);
             position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
-        .therapist-img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
+        .therapist-img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; position: relative; z-index: 2; }
+        .therapist-fallback {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #D4AF37;
+            font-weight: 700;
+            font-size: 2.2rem;
+            letter-spacing: 2px;
+            z-index: 1;
+        }
         .therapist-info { display: flex; flex-direction: column; gap: 0.95rem; }
-        .therapist-badge { display: inline-block; align-self: flex-start; background: rgba(212, 175, 55, 0.14); color: #D4AF37; border: 1px solid rgba(212, 175, 55, 0.4); font-size: 0.8rem; font-weight: 700; padding: 0.28rem 0.8rem; border-radius: 999px; }
-        .therapist-name { font-size: 1.35rem; font-weight: 700; color: #ffffff; }
+        .therapist-badge { display: inline-block; align-self: flex-start; background: rgba(212, 175, 55, 0.15); color: #D4AF37; border: 1px solid rgba(212, 175, 55, 0.45); font-size: 0.8rem; font-weight: 700; padding: 0.3rem 0.85rem; border-radius: 999px; }
+        .therapist-name { font-size: 1.45rem; font-weight: 700; color: #ffffff; }
         .therapist-quote { font-size: 1.12rem; font-weight: 600; color: #D4AF37; line-height: 1.45; }
-        .therapist-bio { color: #bcc2be; font-size: 0.94rem; font-weight: 300; line-height: 1.68; }
+        .therapist-bio { color: #c4cac6; font-size: 0.95rem; font-weight: 300; line-height: 1.7; }
         .trust-pills { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.3rem; }
-        .trust-pill { background: rgba(11, 15, 12, 0.65); border: 1px solid rgba(212, 175, 55, 0.28); color: #e6ece8; font-size: 0.82rem; padding: 0.38rem 0.78rem; border-radius: 10px; }
-
-        /* Social Proof / Reviews */
-        .reviews-section { margin-top: 4rem; }
-        .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
-        .review-card { background: rgba(255, 255, 255, 0.025); border: 1px solid rgba(212, 175, 55, 0.16); border-radius: 18px; padding: 1.4rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.9rem; }
-        .review-stars { color: #D4AF37; font-size: 0.92rem; letter-spacing: 2px; }
-        .review-text { color: #cfd5d1; font-size: 0.9rem; font-weight: 300; line-height: 1.6; }
-        .review-author { color: #9aa19d; font-size: 0.82rem; font-weight: 600; border-top: 1px solid rgba(255,255,255,0.06); padding-top: 0.65rem; }
+        .trust-pill { background: rgba(11, 15, 12, 0.7); border: 1px solid rgba(212, 175, 55, 0.32); color: #e6ece8; font-size: 0.82rem; padding: 0.4rem 0.82rem; border-radius: 10px; }
 
         /* Gift Card Promo */
         .gift-card-box {
@@ -267,9 +276,9 @@
             .book-nav-btn { padding: 0.45rem 0.75rem; font-size: 0.78rem; }
             .lang-btn { padding: 0.28rem 0.42rem; font-size: 0.74rem; }
 
-            .steps-grid, .reviews-grid { grid-template-columns: 1fr; }
-            .therapist-section { flex-direction: column; text-align: center; padding: 1.8rem 1.25rem; gap: 1.4rem; }
-            .therapist-img-container { width: 190px; height: 240px; margin: 0 auto; }
+            .steps-grid { grid-template-columns: 1fr; }
+            .therapist-section { flex-direction: column; text-align: center; padding: 2rem 1.25rem; gap: 1.5rem; }
+            .therapist-img-container { width: 210px; height: 260px; margin: 0 auto; }
             .therapist-badge { align-self: center; }
             .trust-pills { justify-content: center; }
 
@@ -416,7 +425,7 @@
                 <p class="medical-note" id="med-note">თითოეული სეანსი იწყება მოკლე კონსულტაციით, რათა ზუსტად შევაფასოთ თქვენი მდგომარეობა და შევარჩიოთ უსაფრთხო, ეფექტური მიდგომა.</p>
             </section>
 
-            <!-- How a Session Works (Neuromarketing Anxiety Reducer) -->
+            <!-- How a Session Works -->
             <section class="steps-section">
                 <h2 class="section-title" id="steps-title">🧭 <span>როგორ</span> ტარდება ვიზიტი?</h2>
                 <div class="steps-grid">
@@ -441,7 +450,8 @@
             <!-- Therapist Profile & Photo -->
             <section class="therapist-section" aria-label="Specialist">
                 <div class="therapist-img-container">
-                    <img src="therapist.jpg" alt="გიორგი ნადირაძე — GN Massage Bakuriani სპეციალისტი" class="therapist-img">
+                    <img src="therapist.jpg" alt="გიორგი ნადირაძე — GN Massage Bakuriani სპეციალისტი" class="therapist-img" onerror="this.style.display='none'">
+                    <div class="therapist-fallback">GN</div>
                 </div>
                 <div class="therapist-info">
                     <span class="therapist-badge" id="t-badge">👨‍⚕️ სერტიფიცირებული მასაჟის თერაპევტი</span>
@@ -455,34 +465,6 @@
                         <span class="trust-pill" id="tp1">✓ სამკურნალო და სპორტული ტექნიკა</span>
                         <span class="trust-pill" id="tp2">✓ სტერილური, მშვიდი გარემო</span>
                         <span class="trust-pill" id="tp3">✓ პერსონალური მიდგომა</span>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Social Proof / Client Reviews -->
-            <section class="reviews-section">
-                <h2 class="section-title" id="rev-title">⭐ <span>რას ამბობენ</span> სტუმრები</h2>
-                <div class="reviews-grid">
-                    <div class="review-card">
-                        <div>
-                            <div class="review-stars">★★★★★</div>
-                            <p class="review-text" id="rv1-text">„წელის მწვავე სპაზმით მივედი ხანგრძლივი მგზავრობის შემდეგ. სეანსამდე დეტალურად გამომკითხა ყველაფერი და პირველივე პროცედურის მერე თავისუფლად გავიმართე წელში.“</p>
-                        </div>
-                        <div class="review-author" id="rv1-auth">— დავით კ. · ზურგისა და კისრის თერაპია</div>
-                    </div>
-                    <div class="review-card">
-                        <div>
-                            <div class="review-stars">★★★★★</div>
-                            <p class="review-text" id="rv2-text">„სრიალის პირველი დღის მერე ფეხები საერთოდ აღარ მემორჩილებოდა. Deep Tissue მასაჟმა მეორე დილისთვის სრულად აღმადგინა. ძალიან პროფესიონალური მიდგომაა.“</p>
-                        </div>
-                        <div class="review-author" id="rv2-auth">— ნინო მ. · სპორტული Deep Tissue</div>
-                    </div>
-                    <div class="review-card">
-                        <div>
-                            <div class="review-stars">★★★★★</div>
-                            <p class="review-text" id="rv3-text">„კომპიუტერთან მუშაობის გამო კისერში მუდმივი წვა და სიმძიმე მქონდა. ორი სეანსის შემდეგ თავის ტკივილებიც მომეხსნა და ღამითაც მშვიდად მძინავს.“</p>
-                        </div>
-                        <div class="review-author" id="rv3-auth">— ალექსანდრე გ. · მთლიანი სხეულის მასაჟი</div>
                     </div>
                 </div>
             </section>
@@ -610,13 +592,6 @@
                 tQuote: "„ჩემი მთავარი სერტიფიკატი — თქვენი გათავისუფლებული ზურგი და ღიმილია.“",
                 tBio: "ჩემთვის მასაჟი მხოლოდ ტექნიკური მოძრაობები არ არის — ეს არის სხეულის სიღრმისეული გაგება, ტკივილის კერის მიზნობრივი დამუშავება და თითოეულ სტუმარზე ინდივიდუალურად მორგებული აღდგენითი თერაპია.<br><br>ჩემი რეგალიები არ იზომება კედელზე ჩამოკიდებული ქაღალდებით. ჩემი მთავარი ჯილდო ასობით კმაყოფილი, სტრესისა და ქრონიკული ტკივილისგან გათავისუფლებული ადამიანია.",
                 tp1: "✓ სამკურნალო და სპორტული ტექნიკა", tp2: "✓ სტერილური, მშვიდი გარემო", tp3: "✓ პერსონალური მიდგომა",
-                revTitle: "⭐ <span>რას ამბობენ</span> სტუმრები",
-                rv1Text: "„წელის მწვავე სპაზმით მივედი ხანგრძლივი მგზავრობის შემდეგ. სეანსამდე დეტალურად გამომკითხა ყველაფერი და პირველივე პროცედურის მერე თავისუფლად გავიმართე წელში.“",
-                rv1Auth: "— დავით კ. · ზურგისა და კისრის თერაპია",
-                rv2Text: "„სრიალის პირველი დღის მერე ფეხები საერთოდ აღარ მემორჩილებოდა. Deep Tissue მასაჟმა მეორე დილისთვის სრულად აღმადგინა. ძალიან პროფესიონალური მიდგომაა.“",
-                rv2Auth: "— ნინო მ. · სპორტული Deep Tissue",
-                rv3Text: "„კომპიუტერთან მუშაობის გამო კისერში მუდმივი წვა და სიმძიმე მქონდა. ორი სეანსის შემდეგ თავის ტკივილებიც მომეხსნა და ღამითაც მშვიდად მძინავს.“",
-                rv3Auth: "— ალექსანდრე გ. · მთლიანი სხეულის მასაჟი",
                 giftTitle: "🎁 აჩუქე განტვირთვა საყვარელ ადამიანს",
                 giftDesc: "ხელმისაწვდომია ელექტრონული და ფიზიკური სასაჩუქრე ვაუჩერები ნებისმიერ პროცედურაზე — იდეალური საჩუქარი მეგობრისთვის ან მეორე ნახევრისთვის.",
                 giftBtn: "ვაუჩერის შეკვეთა",
@@ -697,13 +672,6 @@
                 tQuote: "“My primary certification is your pain-free back and glowing smile.”",
                 tBio: "To me, massage therapy goes beyond technical execution — it is a deep understanding of the body, targeted relief of tension, and a fully personalized recovery approach for every guest.<br><br>My true credentials aren't measured by framed diplomas on a wall. My greatest achievements are hundreds of happy, pain-free clients.",
                 tp1: "✓ Therapeutic & Sports Techniques", tp2: "✓ Sterile, Calm Environment", tp3: "✓ Personalized Approach",
-                revTitle: "⭐ <span>What</span> Guests Say",
-                rv1Text: "“I came in with an acute lower back spasm after a long drive. He asked detailed questions beforehand and after just one session I could stand straight without pain.”",
-                rv1Auth: "— David K. · Back & Neck Therapy",
-                rv2Text: "“After my first day on the slopes my legs were completely exhausted. The Deep Tissue massage got me ready for skiing the very next morning.”",
-                rv2Auth: "— Nino M. · Sports Deep Tissue",
-                rv3Text: "“Working at a computer left me with constant neck burning and heaviness. After two sessions my headaches disappeared and I sleep deeply again.”",
-                rv3Auth: "— Alexander G. · Full Body Massage",
                 giftTitle: "🎁 Gift Pure Relaxation to Someone Special",
                 giftDesc: "Digital and physical gift vouchers are available for any session — an ideal gift for a friend or partner.",
                 giftBtn: "Order Voucher",
@@ -784,13 +752,6 @@
                 tQuote: "«Мой главный сертификат — ваша здоровая спина и улыбка без боли.»",
                 tBio: "Для меня массаж — это не просто техника, а глубокое понимание механики тела, точечная проработка очагов напряжения и индивидуальный подход к восстановлению каждого гостя.<br><br>Мои регалии не измеряются бумагами на стене. Главная награда — сотни довольных, освобождённых от боли и стресса людей.",
                 tp1: "✓ Лечебная и спортивная техника", tp2: "✓ Стерильная, спокойная обстановка", tp3: "✓ Индивидуальный подход",
-                revTitle: "⭐ <span>Отзывы</span> гостей",
-                rv1Text: "«Пришёл с острым спазмом в пояснице после долгой дороги. Перед сеансом специалист всё подробно расспросил, и уже после первой процедуры я смог свободно выпрямиться.»",
-                rv1Auth: "— Давид К. · Терапия спины и шеи",
-                rv2Text: "«После первого дня на склоне ноги буквально гудели. Массаж Deep Tissue полностью восстановил мышцы к следующему утру. Очень профессиональный подход.»",
-                rv2Auth: "— Нино М. · Спортивный Deep Tissue",
-                rv3Text: "«Из-за сидячей работы за компьютером постоянно жгло и тянуло шею. После двух сеансов прошли головные боли и наладился сон.»",
-                rv3Auth: "— Александр Г. · Массаж всего тела",
                 giftTitle: "🎁 Подарите отдых близкому человеку",
                 giftDesc: "Доступны электронные и печатные подарочные сертификаты на любую процедуру — отличный подарок для друга или второй половинки.",
                 giftBtn: "Заказать сертификат",
@@ -900,11 +861,6 @@
             setText('tp1', t.tp1);
             setText('tp2', t.tp2);
             setText('tp3', t.tp3);
-
-            setText('rev-title', t.revTitle, true);
-            setText('rv1-text', t.rv1Text); setText('rv1-auth', t.rv1Auth);
-            setText('rv2-text', t.rv2Text); setText('rv2-auth', t.rv2Auth);
-            setText('rv3-text', t.rv3Text); setText('rv3-auth', t.rv3Auth);
 
             setText('gift-title', t.giftTitle);
             setText('gift-desc', t.giftDesc);
