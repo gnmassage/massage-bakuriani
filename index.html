@@ -214,34 +214,23 @@
         .section-title { text-align: center; font-size: clamp(1.38rem, 3.5vw, 1.85rem); color: #ffffff; margin-bottom: 2rem; font-weight: 700; line-height: 1.3; }
         .section-title span { color: #D4AF37; }
 
-        /* Symptom Matcher Block */
+        /* Symptom Headings Block (Static Informational Cards) */
         .symptom-section { margin-bottom: 3.5rem; }
         .symptom-sub { text-align: center; color: #9ea5a0; font-size: 0.92rem; margin: -1.3rem auto 1.5rem; font-weight: 300; }
         .symptom-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.9rem; }
-        .symptom-btn {
-            background: rgba(255, 255, 255, 0.03);
-            border: 1px solid rgba(212, 175, 55, 0.25);
+        .symptom-card {
+            background: rgba(255, 255, 255, 0.025);
+            border: 1px solid rgba(212, 175, 55, 0.22);
             border-radius: 16px;
             padding: 1.15rem 1.25rem;
-            text-align: left;
-            cursor: pointer;
-            transition: all 0.25s ease;
             display: flex;
             align-items: center;
-            justify-content: space-between;
-            gap: 0.8rem;
+            gap: 0.85rem;
             color: #fff;
         }
-        .symptom-btn:hover {
-            background: rgba(212, 175, 55, 0.1);
-            border-color: #D4AF37;
-            transform: translateY(-2px);
-        }
-        .symptom-left { display: flex; align-items: center; gap: 0.8rem; }
-        .symptom-emoji { font-size: 1.45rem; flex-shrink: 0; }
-        .symptom-q { font-size: 0.94rem; font-weight: 600; color: #ffffff; line-height: 1.35; }
-        .symptom-hint { font-size: 0.8rem; color: #D4AF37; margin-top: 0.2rem; }
-        .symptom-arrow { color: #D4AF37; font-size: 1.1rem; font-weight: 700; flex-shrink: 0; }
+        .symptom-emoji { font-size: 1.5rem; flex-shrink: 0; }
+        .symptom-q { font-size: 0.95rem; font-weight: 600; color: #ffffff; line-height: 1.38; margin: 0; }
+        .symptom-hint { font-size: 0.82rem; color: #D4AF37; margin-top: 0.25rem; font-weight: 400; }
 
         /* Services */
         .services-grid { display: flex; flex-direction: column; gap: 1.35rem; }
@@ -254,12 +243,6 @@
             scroll-margin-top: 90px;
         }
         .service-card:hover { border-color: rgba(212, 175, 55, 0.48); transform: translateY(-2px); }
-
-        .service-card.highlight-card {
-            border-color: #D4AF37 !important;
-            box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.35), 0 14px 36px rgba(212, 175, 55, 0.22) !important;
-            background: rgba(212, 175, 55, 0.09) !important;
-        }
 
         .service-card.vip-card {
             background: linear-gradient(135deg, rgba(212, 175, 55, 0.14) 0%, rgba(20, 24, 21, 0.92) 100%);
@@ -516,54 +499,42 @@
         </section>
 
         <div class="container">
-            <!-- Symptom Matcher (Premium & Relatable) -->
-            <section class="symptom-section" aria-label="Symptom matcher">
+            <!-- Symptom Headings Block (Static Cards) -->
+            <section class="symptom-section" aria-label="Therapy guidance">
                 <h2 class="section-title" id="sym-title">✨ <span>დასვენება</span> საუკეთესო დროა სხეულის სრულად აღსადგენად</h2>
-                <p class="symptom-sub" id="sym-sub">აირჩიეთ თქვენი მდგომარეობა — ერთი დაჭერით გიჩვენებთ პროცედურას, რომელიც ქალაქში დაგროვილ დაძაბულობასა და სრიალის დაღლილობას ბოლომდე მოგიხსნით.</p>
+                <p class="symptom-sub" id="sym-sub">ქვემოთ მოცემულია პროცედურები, რომლებიც ქალაქში დაგროვილ დაძაბულობასა და სრიალის დაღლილობას ბოლომდე მოგიხსნით:</p>
                 <div class="symptom-grid">
-                    <button type="button" class="symptom-btn" onclick="focusService('card-s3')">
-                        <div class="symptom-left">
-                            <span class="symptom-emoji">💻</span>
-                            <div>
-                                <div class="symptom-q" id="sq1">კომპიუტერისა და საჭისგან კისერი და ზურგი ქვასავით გაქვთ?</div>
-                                <div class="symptom-hint" id="sh1">→ ზურგისა და კისრის სამკურნალო თერაპია (40 წთ)</div>
-                            </div>
+                    <div class="symptom-card">
+                        <span class="symptom-emoji">💻</span>
+                        <div>
+                            <h3 class="symptom-q" id="sq1">კომპიუტერისა და საჭისგან კისერი და ზურგი ქვასავით გაქვთ?</h3>
+                            <div class="symptom-hint" id="sh1">ზურგისა და კისრის სამკურნალო თერაპია (40 წთ)</div>
                         </div>
-                        <span class="symptom-arrow">↓</span>
-                    </button>
+                    </div>
 
-                    <button type="button" class="symptom-btn" onclick="focusService('card-s2')">
-                        <div class="symptom-left">
-                            <span class="symptom-emoji">🎿</span>
-                            <div>
-                                <div class="symptom-q" id="sq2">სრიალისა და დატვირთვის შემდეგ ფეხები და წელი გეწვით?</div>
-                                <div class="symptom-hint" id="sh2">→ სპორტული აღდგენა Deep Tissue (60–65 წთ)</div>
-                            </div>
+                    <div class="symptom-card">
+                        <span class="symptom-emoji">🎿</span>
+                        <div>
+                            <h3 class="symptom-q" id="sq2">სრიალისა და დატვირთვის შემდეგ ფეხები და წელი გეწვით?</h3>
+                            <div class="symptom-hint" id="sh2">სპორტული აღდგენა Deep Tissue (60–65 წთ)</div>
                         </div>
-                        <span class="symptom-arrow">↓</span>
-                    </button>
+                    </div>
 
-                    <button type="button" class="symptom-btn" onclick="focusService('card-vip')">
-                        <div class="symptom-left">
-                            <span class="symptom-emoji">👑</span>
-                            <div>
-                                <div class="symptom-q" id="sq3">ქალაქის სტრესი დაგიგროვდათ და გინდათ ბოლომდე აღიდგინოთ თავი?</div>
-                                <div class="symptom-hint" id="sh3">→ VIP სრული აღდგენა (90 წთ)</div>
-                            </div>
+                    <div class="symptom-card">
+                        <span class="symptom-emoji">👑</span>
+                        <div>
+                            <h3 class="symptom-q" id="sq3">ქალაქის სტრესი დაგიგროვდათ და გინდათ ბოლომდე აღიდგინოთ თავი?</h3>
+                            <div class="symptom-hint" id="sh3">VIP სრული აღდგენა (90 წთ)</div>
                         </div>
-                        <span class="symptom-arrow">↓</span>
-                    </button>
+                    </div>
 
-                    <button type="button" class="symptom-btn" onclick="focusService('card-bundle')">
-                        <div class="symptom-left">
-                            <span class="symptom-emoji">🥂</span>
-                            <div>
-                                <div class="symptom-q" id="sq4">მეგობრებთან ერთად ისვენებთ ან რამდენიმე ვიზიტს გეგმავთ?</div>
-                                <div class="symptom-hint" id="sh4">→ სამეგობრო პაკეტი: 4 სეანსი + 1 საჩუქრად</div>
-                            </div>
+                    <div class="symptom-card">
+                        <span class="symptom-emoji">🥂</span>
+                        <div>
+                            <h3 class="symptom-q" id="sq4">მეგობრებთან ერთად ისვენებთ ან რამდენიმე ვიზიტს გეგმავთ?</h3>
+                            <div class="symptom-hint" id="sh4">სამეგობრო პაკეტი: 4 სეანსი + 1 საჩუქრად</div>
                         </div>
-                        <span class="symptom-arrow">↓</span>
-                    </button>
+                    </div>
                 </div>
             </section>
 
@@ -851,15 +822,15 @@
                 vb2: "სრული აღდგენა სრიალის, მგზავრობისა და ყოველდღიური სტრესის შემდეგ",
 
                 symTitle: "✨ <span>დასვენება</span> საუკეთესო დროა სხეულის სრულად აღსადგენად",
-                symSub: "აირჩიეთ თქვენი მდგომარეობა — ერთი დაჭერით გიჩვენებთ პროცედურას, რომელიც ქალაქში დაგროვილ დაძაბულობასა და სრიალის დაღლილობას ბოლომდე მოგიხსნით.",
+                symSub: "ქვემოთ მოცემულია პროცედურები, რომლებიც ქალაქში დაგროვილ დაძაბულობასა და სრიალის დაღლილობას ბოლომდე მოგიხსნით:",
                 sq1: "კომპიუტერისა და საჭისგან კისერი და ზურგი ქვასავით გაქვთ?",
-                sh1: "→ ზურგისა და კისრის სამკურნალო თერაპია (40 წთ)",
+                sh1: "ზურგისა და კისრის სამკურნალო თერაპია (40 წთ)",
                 sq2: "სრიალისა და დატვირთვის შემდეგ ფეხები და წელი გეწვით?",
-                sh2: "→ სპორტული აღდგენა Deep Tissue (60–65 წთ)",
+                sh2: "სპორტული აღდგენა Deep Tissue (60–65 წთ)",
                 sq3: "ქალაქის სტრესი დაგიგროვდათ და გინდათ ბოლომდე აღიდგინოთ თავი?",
-                sh3: "→ VIP სრული აღდგენა (90 წთ)",
+                sh3: "VIP სრული აღდგენა (90 წთ)",
                 sq4: "მეგობრებთან ერთად ისვენებთ ან რამდენიმე ვიზიტს გეგმავთ?",
-                sh4: "→ სამეგობრო პაკეტი: 4 სეანსი + 1 საჩუქრად",
+                sh4: "სამეგობრო პაკეტი: 4 სეანსი + 1 საჩუქრად",
 
                 servicesTitle: "❄️ <span>სერვისები</span> და მთის თერაპიები",
                 t1: "🔥 ყველაზე მოთხოვნადი | 🎯 ვისთვის არის: სხეულის სრული აღდგენისთვის, ენერგიის მოსამატებლად და ქალაქის დაღლილობის მოსახსნელად.",
@@ -971,15 +942,15 @@
                 vb2: "Full Recovery After Skiing, Travel & Everyday City Stress",
 
                 symTitle: "✨ <span>Vacation</span> Is the Best Time for Complete Body Recovery",
-                symSub: "Select what your body needs right now — in one tap, we’ll guide you to the ideal therapy to release accumulated city tension and mountain fatigue.",
+                symSub: "Below are the targeted therapies designed to completely release accumulated city tension and mountain fatigue:",
                 sq1: "Neck and back stiff like stone from long desk hours and driving?",
-                sh1: "→ Therapeutic Back & Neck Massage (40 min)",
+                sh1: "Therapeutic Back & Neck Massage (40 min)",
                 sq2: "Legs and lower back burning after skiing and active days?",
-                sh2: "→ Skiers & Sports Recovery Deep Tissue (60–65 min)",
+                sh2: "Skiers & Sports Recovery Deep Tissue (60–65 min)",
                 sq3: "Carrying heavy city stress and ready for a complete head-to-toe reset?",
-                sh3: "→ VIP Complete Recovery Session (90 min)",
+                sh3: "VIP Complete Recovery Session (90 min)",
                 sq4: "Vacationing with friends or planning multiple recovery sessions?",
-                sh4: "→ Friends & Course Bundle: 4 Sessions + 1 Free",
+                sh4: "Friends & Course Bundle: 4 Sessions + 1 Free",
 
                 servicesTitle: "❄️ <span>Services</span> & Mountain Therapies",
                 t1: "🔥 Most Popular | 🎯 Ideal for: Total body recovery, boosting energy & relieving accumulated urban fatigue.",
@@ -1091,15 +1062,15 @@
                 vb2: "Полное восстановление после катания, дороги и повседневного городского стресса",
 
                 symTitle: "✨ <span>Отдых</span> — лучшее время для полного восстановления тела",
-                symSub: "Выберите ваше состояние — одним нажатием покажем процедуру, которая полностью снимет накопленное в городе напряжение и усталость после склонов.",
+                symSub: "Ниже представлены процедуры, которые полностью снимут накопленное в городе напряжение и усталость после склонов:",
                 sq1: "После компьютера и руля шея и спина словно каменные?",
-                sh1: "→ Лечебная терапия спины и шеи (40 мин)",
+                sh1: "Лечебная терапия спины и шеи (40 мин)",
                 sq2: "После лыж и нагрузок ноги и поясница буквально горят?",
-                sh2: "→ Спортивное восстановление Deep Tissue (60–65 мин)",
+                sh2: "Спортивное восстановление Deep Tissue (60–65 мин)",
                 sq3: "Накопился городской стресс и хочется восстановиться на все 100%?",
-                sh3: "→ VIP полное восстановление (90 мин)",
+                sh3: "VIP полное восстановление (90 мин)",
                 sq4: "Отдыхаете компанией друзей или планируете курс сеансов?",
-                sh4: "→ Пакет для компании: 4 сеанса + 1 в подарок",
+                sh4: "Пакет для компании: 4 сеанса + 1 в подарок",
 
                 servicesTitle: "❄️ <span>Услуги</span> и горные терапии",
                 t1: "🔥 Самый популярный | 🎯 Для кого: Для полного восстановления тела, прилива энергии и снятия накопленной усталости.",
@@ -1199,15 +1170,6 @@
                 }
             }
         };
-
-        function focusService(cardId) {
-            const card = document.getElementById(cardId);
-            if (!card) return;
-            document.querySelectorAll('.service-card').forEach(c => c.classList.remove('highlight-card'));
-            card.scrollIntoView({ behavior: 'smooth', block: 'center' });
-            card.classList.add('highlight-card');
-            setTimeout(() => card.classList.remove('highlight-card'), 2600);
-        }
 
         function setText(id, val, isHtml = false) {
             const el = document.getElementById(id);
