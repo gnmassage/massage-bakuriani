@@ -214,24 +214,6 @@
         .section-title { text-align: center; font-size: clamp(1.38rem, 3.5vw, 1.85rem); color: #ffffff; margin-bottom: 2rem; font-weight: 700; line-height: 1.3; }
         .section-title span { color: #D4AF37; }
 
-        /* Symptom Headings Block (Static Informational Cards) */
-        .symptom-section { margin-bottom: 3.5rem; }
-        .symptom-sub { text-align: center; color: #9ea5a0; font-size: 0.92rem; margin: -1.3rem auto 1.5rem; font-weight: 300; }
-        .symptom-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.9rem; }
-        .symptom-card {
-            background: rgba(255, 255, 255, 0.025);
-            border: 1px solid rgba(212, 175, 55, 0.22);
-            border-radius: 16px;
-            padding: 1.15rem 1.25rem;
-            display: flex;
-            align-items: center;
-            gap: 0.85rem;
-            color: #fff;
-        }
-        .symptom-emoji { font-size: 1.5rem; flex-shrink: 0; }
-        .symptom-q { font-size: 0.95rem; font-weight: 600; color: #ffffff; line-height: 1.38; margin: 0; }
-        .symptom-hint { font-size: 0.82rem; color: #D4AF37; margin-top: 0.25rem; font-weight: 400; }
-
         /* Services */
         .services-grid { display: flex; flex-direction: column; gap: 1.35rem; }
         .service-card {
@@ -442,7 +424,6 @@
             .book-nav-btn { padding: 0.45rem 0.75rem; font-size: 0.78rem; }
             .lang-btn { padding: 0.28rem 0.42rem; font-size: 0.74rem; }
 
-            .symptom-grid { grid-template-columns: 1fr; }
             .steps-grid { grid-template-columns: 1fr; }
             .therapist-section { flex-direction: column; text-align: center; padding: 2rem 1.25rem; gap: 1.5rem; }
             .therapist-img-container { width: 210px; height: 260px; margin: 0 auto; }
@@ -499,45 +480,6 @@
         </section>
 
         <div class="container">
-            <!-- Symptom Headings Block (Static Cards) -->
-            <section class="symptom-section" aria-label="Therapy guidance">
-                <h2 class="section-title" id="sym-title">✨ <span>დასვენება</span> საუკეთესო დროა სხეულის სრულად აღსადგენად</h2>
-                <p class="symptom-sub" id="sym-sub">ქვემოთ მოცემულია პროცედურები, რომლებიც ქალაქში დაგროვილ დაძაბულობასა და სრიალის დაღლილობას ბოლომდე მოგიხსნით:</p>
-                <div class="symptom-grid">
-                    <div class="symptom-card">
-                        <span class="symptom-emoji">💻</span>
-                        <div>
-                            <h3 class="symptom-q" id="sq1">კომპიუტერისა და საჭისგან კისერი და ზურგი ქვასავით გაქვთ?</h3>
-                            <div class="symptom-hint" id="sh1">ზურგისა და კისრის სამკურნალო თერაპია (40 წთ)</div>
-                        </div>
-                    </div>
-
-                    <div class="symptom-card">
-                        <span class="symptom-emoji">🎿</span>
-                        <div>
-                            <h3 class="symptom-q" id="sq2">სრიალისა და დატვირთვის შემდეგ ფეხები და წელი გეწვით?</h3>
-                            <div class="symptom-hint" id="sh2">სპორტული აღდგენა Deep Tissue (60–65 წთ)</div>
-                        </div>
-                    </div>
-
-                    <div class="symptom-card">
-                        <span class="symptom-emoji">👑</span>
-                        <div>
-                            <h3 class="symptom-q" id="sq3">ქალაქის სტრესი დაგიგროვდათ და გინდათ ბოლომდე აღიდგინოთ თავი?</h3>
-                            <div class="symptom-hint" id="sh3">VIP სრული აღდგენა (90 წთ)</div>
-                        </div>
-                    </div>
-
-                    <div class="symptom-card">
-                        <span class="symptom-emoji">🥂</span>
-                        <div>
-                            <h3 class="symptom-q" id="sq4">მეგობრებთან ერთად ისვენებთ ან რამდენიმე ვიზიტს გეგმავთ?</h3>
-                            <div class="symptom-hint" id="sh4">სამეგობრო პაკეტი: 4 სეანსი + 1 საჩუქრად</div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
             <!-- Services -->
             <section id="services">
                 <h2 class="section-title" id="services-title">❄️ <span>სერვისები</span> და მთის თერაპიები</h2>
@@ -620,7 +562,7 @@
                             <h3 class="service-title" id="s7-title">VIP სრული აღდგენა — 90-წუთიანი პრემიუმ სეანსი</h3>
                             <div class="service-price">180 ₾</div>
                         </div>
-                        <div class="target-tag" id="t7">💎 ვისთვის არის: მათთვის, ვისაც სურს ქალაქში დაგროვილი ქრონიკული დაძაბულობისა და სრიალის დაღლილობის 100%-ით მოხსნა აჩქარების გარეშე.</div>
+                        <div class="target-tag" id="t7">💎 ვისთვის არის: მათთვის, ვისაც ძალიან უყვარს მასაჟი, უნდა რეალობიდან მოწყვეტა და ქალაქში დაგროვილი დაძაბულობისა და სრიალის დაღლილობის 100%-ით მოხსნა აჩქარების გარეშე.</div>
                         <p class="service-desc" id="s7-desc">სრული 90-წუთიანი ინდივიდუალური პროგრამა: მთლიანი სხეულის ღრმა და სარელაქსაციო დამუშავების კომბინაცია, განსაკუთრებული აქცენტით კისერზე, წელსა და გადაღლილ ტერფებზე.</p>
                         <div class="service-meta">
                             <div>⏱ <span id="dur-text-7">ხანგრძლივობა:</span> <span>90 <span id="m7">წუთი</span></span></div>
@@ -821,17 +763,6 @@
                 vb1: "<b>100%-იანი შედეგის გარანტია:</b> თუ უკმაყოფილო დარჩებით, თანხას სრულად გიბრუნებთ",
                 vb2: "სრული აღდგენა სრიალის, მგზავრობისა და ყოველდღიური სტრესის შემდეგ",
 
-                symTitle: "✨ <span>დასვენება</span> საუკეთესო დროა სხეულის სრულად აღსადგენად",
-                symSub: "ქვემოთ მოცემულია პროცედურები, რომლებიც ქალაქში დაგროვილ დაძაბულობასა და სრიალის დაღლილობას ბოლომდე მოგიხსნით:",
-                sq1: "კომპიუტერისა და საჭისგან კისერი და ზურგი ქვასავით გაქვთ?",
-                sh1: "ზურგისა და კისრის სამკურნალო თერაპია (40 წთ)",
-                sq2: "სრიალისა და დატვირთვის შემდეგ ფეხები და წელი გეწვით?",
-                sh2: "სპორტული აღდგენა Deep Tissue (60–65 წთ)",
-                sq3: "ქალაქის სტრესი დაგიგროვდათ და გინდათ ბოლომდე აღიდგინოთ თავი?",
-                sh3: "VIP სრული აღდგენა (90 წთ)",
-                sq4: "მეგობრებთან ერთად ისვენებთ ან რამდენიმე ვიზიტს გეგმავთ?",
-                sh4: "სამეგობრო პაკეტი: 4 სეანსი + 1 საჩუქრად",
-
                 servicesTitle: "❄️ <span>სერვისები</span> და მთის თერაპიები",
                 t1: "🔥 ყველაზე მოთხოვნადი | 🎯 ვისთვის არის: სხეულის სრული აღდგენისთვის, ენერგიის მოსამატებლად და ქალაქის დაღლილობის მოსახსნელად.",
                 t2: "🔥 ყველაზე მოთხოვნადი | 🎯 ვისთვის არის: მოთხილამურეებისთვის, სნოუბორდისტებისთვის და ფიზიკური დატვირთვის შემდეგ კუნთების ღრმა დაჭიმულობის მოსახსნელად.",
@@ -839,7 +770,7 @@
                 t4: "🎯 ვისთვის არის: ქალაქის ქრონიკული სტრესის მოსახსნელად, ნერვული სისტემის დასამშვიდებლად, ღრმა ძილისა და სრული გადატვირთვისთვის.",
                 t5: "🎯 ვისთვის არის: ფეხების სიმძიმის, შეშუპების მოსახსნელად და ხანგრძლივი ფეხზე დგომის ან აქტიური დღის შემდეგ სიმსუბუქის დასაბრუნებლად.",
                 vipBadge: "👑 VIP პრემიუმ თერაპია · მაქსიმალური შედეგი",
-                t7: "💎 ვისთვის არის: მათთვის, ვისაც სურს ქალაქში დაგროვილი ქრონიკული დაძაბულობისა და სრიალის დაღლილობის 100%-ით მოხსნა აჩქარების გარეშე.",
+                t7: "💎 ვისთვის არის: მათთვის, ვისაც ძალიან უყვარს მასაჟი, უნდა რეალობიდან მოწყვეტა და ქალაქში დაგროვილი დაძაბულობისა და სრიალის დაღლილობის 100%-ით მოხსნა აჩქარების გარეშე.",
                 bundleBadge: "🎁 სამეგობრო და კურსის პაკეტი · 4 + 1 საჩუქრად",
                 t8: "🥂 ვისთვის არის: მეგობრებისთვის, ოჯახის წევრებისთვის ან ერთი ადამიანის სრული გამაჯანსაღებელი კურსისთვის (დაზოგეთ 120 ₾).",
                 hhBadge: "⏰ HAPPY HOURS · მოქმედებს მხოლოდ 10:00-დან 16:00 საათამდე",
@@ -941,17 +872,6 @@
                 vb1: "<b>100% Satisfaction Guarantee:</b> If you are not satisfied, we refund your money completely",
                 vb2: "Full Recovery After Skiing, Travel & Everyday City Stress",
 
-                symTitle: "✨ <span>Vacation</span> Is the Best Time for Complete Body Recovery",
-                symSub: "Below are the targeted therapies designed to completely release accumulated city tension and mountain fatigue:",
-                sq1: "Neck and back stiff like stone from long desk hours and driving?",
-                sh1: "Therapeutic Back & Neck Massage (40 min)",
-                sq2: "Legs and lower back burning after skiing and active days?",
-                sh2: "Skiers & Sports Recovery Deep Tissue (60–65 min)",
-                sq3: "Carrying heavy city stress and ready for a complete head-to-toe reset?",
-                sh3: "VIP Complete Recovery Session (90 min)",
-                sq4: "Vacationing with friends or planning multiple recovery sessions?",
-                sh4: "Friends & Course Bundle: 4 Sessions + 1 Free",
-
                 servicesTitle: "❄️ <span>Services</span> & Mountain Therapies",
                 t1: "🔥 Most Popular | 🎯 Ideal for: Total body recovery, boosting energy & relieving accumulated urban fatigue.",
                 t2: "🔥 Most Popular | 🎯 Ideal for: Skiers, snowboarders, and releasing deep muscle tightness after heavy physical workload.",
@@ -959,7 +879,7 @@
                 t4: "🎯 Ideal for: Relieving chronic city stress, calming the nervous system, improving sleep & complete reset.",
                 t5: "🎯 Ideal for: Heavy legs, swelling relief & restoring lightness after standing all day or active mountain hours.",
                 vipBadge: "👑 VIP Premium Therapy · Maximum Restoration",
-                t7: "💎 Ideal for: Those looking to completely release accumulated urban tension and slope fatigue with zero rush.",
+                t7: "💎 Ideal for: Those who truly love massage, want to disconnect from reality, and completely release accumulated tension and slope fatigue with zero rush.",
                 bundleBadge: "🎁 Friends & Course Bundle · 4 + 1 Free",
                 t8: "🥂 Ideal for: Friends, family members, or a full personal recovery course (save 120 GEL).",
                 hhBadge: "⏰ HAPPY HOURS · Valid ONLY from 10:00 to 16:00",
@@ -1061,17 +981,6 @@
                 vb1: "<b>Гарантия 100% результата:</b> Если вы останетесь недовольны, мы полностью вернём деньги",
                 vb2: "Полное восстановление после катания, дороги и повседневного городского стресса",
 
-                symTitle: "✨ <span>Отдых</span> — лучшее время для полного восстановления тела",
-                symSub: "Ниже представлены процедуры, которые полностью снимут накопленное в городе напряжение и усталость после склонов:",
-                sq1: "После компьютера и руля шея и спина словно каменные?",
-                sh1: "Лечебная терапия спины и шеи (40 мин)",
-                sq2: "После лыж и нагрузок ноги и поясница буквально горят?",
-                sh2: "Спортивное восстановление Deep Tissue (60–65 мин)",
-                sq3: "Накопился городской стресс и хочется восстановиться на все 100%?",
-                sh3: "VIP полное восстановление (90 мин)",
-                sq4: "Отдыхаете компанией друзей или планируете курс сеансов?",
-                sh4: "Пакет для компании: 4 сеанса + 1 в подарок",
-
                 servicesTitle: "❄️ <span>Услуги</span> и горные терапии",
                 t1: "🔥 Самый популярный | 🎯 Для кого: Для полного восстановления тела, прилива энергии и снятия накопленной усталости.",
                 t2: "🔥 Самый популярный | 🎯 Для кого: Лыжников, сноубордистов и снятия глубокого мышечного напряжения после физических нагрузок.",
@@ -1079,7 +988,7 @@
                 t4: "🎯 Для кого: Снятия хронического городского стресса, успокоения нервной системы, глубокого сна и полной перезагрузки.",
                 t5: "🎯 Для кого: Снятия тяжести и отёчности ног после долгого дня на ногах или активного отдыха.",
                 vipBadge: "👑 VIP Премиум-терапия · Максимальный эффект",
-                t7: "💎 Для кого: Для тех, кто хочет без спешки и на 100% снять хроническое городское напряжение и усталость после катания.",
+                t7: "💎 Для кого: Для тех, кто очень любит массаж, хочет отключиться от реальности и без спешки на 100% снять накопленное напряжение и усталость после катания.",
                 bundleBadge: "🎁 Пакет для друзей и курса · 4 + 1 в подарок",
                 t8: "🥂 Для кого: Для компании друзей, семьи или полного личного оздоровительного курса (экономия 120 ₾).",
                 hhBadge: "⏰ HAPPY HOURS · Действует ТОЛЬКО с 10:00 до 16:00",
@@ -1197,13 +1106,6 @@
 
             setText('vb1', t.vb1, true);
             setText('vb2', t.vb2);
-
-            setText('sym-title', t.symTitle, true);
-            setText('sym-sub', t.symSub);
-            setText('sq1', t.sq1); setText('sh1', t.sh1);
-            setText('sq2', t.sq2); setText('sh2', t.sh2);
-            setText('sq3', t.sq3); setText('sh3', t.sh3);
-            setText('sq4', t.sq4); setText('sh4', t.sh4);
 
             setText('services-title', t.servicesTitle, true);
             setText('t1', t.t1);
