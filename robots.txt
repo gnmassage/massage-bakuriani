@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://massage-bakuriani.vercel.app/sitemap.xml
